@@ -1,5 +1,7 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:05/12/26
+## Date:06/12/26
+NAME : MONISHKUMAR V
+REG NO : 212223040116
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
